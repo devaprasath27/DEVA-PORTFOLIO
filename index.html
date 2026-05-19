@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Devaprasath.S</title>
+    <meta name="description"
+        content="Personal Portfolio of Devaprasath.S - Textile Technology Student & Tech Enthusiast">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">Devaprasath.S</a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="skills/index.html" class="nav__link">Assignments</a></li>
+                    <li class="nav__item"><a href="resume.html" class="nav__link">Resume</a></li>
+                    <li class="nav__item"><a href="links.html" class="nav__link">Socials</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- HERO SECTION -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <h3 class="home__subtitle">Hello, I'm</h3>
+                    <h1 class="home__title">Devaprasath.S</h1>
+                    <h3 class="home__education">Textile Technology Student</h3>
+                    <p class="home__description">
+                        3rd Year B.Tech Student at Kumaraguru College of Technology (KCT).
+                        Based in Coimbatore. Exploring the intersection of materials and technology.
+                    </p>
+                    <a href="links.html" class="button button--flex">
+                        Connect <i class="fa-regular fa-paper-plane button__icon"></i>
+                    </a>
+                </div>
+                <div class="home__img-wrapper">
+                    <img src="23btt009.png" alt="Devaprasath.S" class="home__img"
+                        style="width: 250px; border-radius: 50%; display: block;">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about section" id="about">
+            <h2 class="section__title">About Me</h2>
+            <span class="section__subtitle">My Introduction</span>
+            <div class="about__container container grid">
+                <div class="about__data">
+                    <p class="about__description">
+                        I am Devaprasath.S, currently pursuing my 3rd year B.Tech in Textile Technology at
+                        <strong>Kumaraguru
+                            College of Technology (KCT)</strong>, Coimbatore.
+                        <br><br>
+                        My academic journey started at <strong>The Indian Public School (TIPS)</strong> (IGCSE) until
+                        10th grade, followed by 12th grade at <strong>SSVM Institutions</strong> (CBSE).
+                        I am passionate about technology and design, with skills ranging from Fusion 360 to Python
+                        programming.
+                    </p>
+                    <div class="about__buttons">
+                        <a href="resume.html" class="button button--flex">
+                            View Resume <i class="fa-solid fa-file-contract button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS PREVIEW -->
+        <section class="skills section">
+            <h2 class="section__title">Assignments</h2>
+            <span class="section__subtitle">Technical Proficiency</span>
+
+            <div class="skills__container container grid">
+                <!-- Fusion 360 -->
+                <a href="skills/fusion360.html" class="skills__content skill-card">
+                    <i class="fa-solid fa-cube skill-icon"></i>
+                    <h3 class="skills__title">Fusion 360</h3>
+                </a>
+
+                <!-- Python -->
+                <a href="skills/python.html" class="skills__content skill-card">
+                    <i class="fa-brands fa-python skill-icon"></i>
+                    <h3 class="skills__title">Python</h3>
+                </a>
+
+                <!-- MIT App Inventor -->
+                <a href="skills/mit-app-inventor.html" class="skills__content skill-card">
+                    <i class="fa-solid fa-mobile-screen skill-icon"></i>
+                    <h3 class="skills__title">MIT App Inventor</h3>
+                </a>
+
+                <!-- Scratch -->
+                <a href="skills/scratch.html" class="skills__content skill-card">
+                    <i class="fa-solid fa-puzzle-piece skill-icon"></i>
+                    <h3 class="skills__title">Scratch</h3>
+                </a>
+
+                <!-- Tinkercad -->
+                <a href="skills/tinkercad.html" class="skills__content skill-card">
+                    <i class="fa-solid fa-shapes skill-icon"></i>
+                    <h3 class="skills__title">Tinkercad</h3>
+                </a>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Projects</h2>
+            <span class="section__subtitle">Most recent work</span>
+            <div class="projects__container container grid">
+                <!-- Project 1 -->
+                <div class="projects__card">
+                    <div class="projects__content">
+                        <h3 class="projects__title">Project Name 1</h3>
+                        <p class="projects__description">
+                            Brief description of the project. What tech stack was used? What problem did it solve?
+                        </p>
+                        <a href="#" class="button button--flex button--small projects__button">
+                            Demo <i class="fa-solid fa-arrow-right button__icon"></i>
+                        </a>
+                        <a href="#" class="button button--flex button--small projects__button button--ghost">
+                            GitHub <i class="fa-brands fa-github button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="projects__card">
+                    <div class="projects__content">
+                        <h3 class="projects__title">Project Name 2</h3>
+                        <p class="projects__description">
+                            Brief description of the project. A collaborative web app built during a hackathon.
+                        </p>
+                        <a href="#" class="button button--flex button--small projects__button">
+                            Demo <i class="fa-solid fa-arrow-right button__icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT PREVIEW -->
+        <section class="contact section">
+            <div class="contact__container container grid">
+                <div class="contact__content" style="text-align: center;">
+                    <h2 class="section__title">Let's Connect</h2>
+                    <a href="links.html" class="button button--flex">
+                        Visit Socials & Contact <i class="fa-solid fa-arrow-right button__icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Devaprasath.S</h1>
+            <ul class="footer__list">
+                <li><a href="index.html" class="footer__link">Home</a></li>
+                <li><a href="skills/index.html" class="footer__link">Assignments</a></li>
+                <li><a href="resume.html" class="footer__link">Resume</a></li>
+            </ul>
+            <div class="footer__social">
+                <a href="links.html" class="footer__social-link"><i class="fa-solid fa-link"></i></a>
+            </div>
+            <span class="footer__copy">&#169; 2026 Devaprasath.S. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

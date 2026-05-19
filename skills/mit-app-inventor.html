@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIT App Inventor | Devaprasath.S</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav__logo">&lt; Devaprasath.S /&gt;</a>
+            <a href="index.html" class="nav__link"><i class="fa-solid fa-arrow-left"></i> Back to Skills</a>
+        </nav>
+    </header>
+
+    <main class="main section container">
+        <h2 class="section__title">MIT App Inventor</h2>
+        <span class="section__subtitle">Android App Development</span>
+
+        <div class="skill-doc-content">
+            <h3>Objective</h3>
+            <p>
+                To design, develop, and deploy functional Android applications using MIT App Inventor.
+                The objective is to leverage block-based coding to solve real-world problems by integrating device
+                sensors,
+                databases, and intuitive User Interfaces (UI).
+            </p>
+
+            <h3>Featured Project: Shopping List Tracker</h3>
+            <p>
+                The <strong>Shopping List Tracker</strong> is a mobile application that allows users to manage their
+                shopping items effectively.
+                It emphasizes data persistence and list handling, ensuring that user data is preserved across sessions.
+            </p>
+
+            <h3>Technical Breakdown</h3>
+            <h4>1. User Interface (UI) Architecture</h4>
+            <p>
+                The app features a clean and interactive interface designed for ease of use. Key components include:
+            </p>
+            <ul>
+                <li><strong>TextBox:</strong> For capturing new shopping item names.</li>
+                <li><strong>Buttons:</strong> Dedicated buttons for adding new items and clearing/deleting list entries.
+                </li>
+                <li><strong>ListView:</strong> Dynamically displays the current shopping list to the user.</li>
+            </ul>
+
+            <h4>2. Data Persistence (TinyDB)</h4>
+            <p>
+                I implemented <strong>TinyDB</strong> for local storage, allowing the application to save the shopping
+                list on the device.
+                When the app starts (`Screen.Initialize`), it retrieves the existing list from TinyDB. When an item is
+                added or deleted,
+                the database is updated in real-time, ensuring no data loss.
+            </p>
+
+            <h4>3. Logic & Blocks</h4>
+            <p>
+                The application logic is driven by event blocks and list management:
+            </p>
+            <ul>
+                <li><strong>Event Handling:</strong> Capturing clicks on the "Add" and "Delete" buttons to trigger list
+                    updates.</li>
+                <li><strong>List Management:</strong> Utilizing blocks to add items to a list variable and remove
+                    selected items.</li>
+                <li><strong>Conditionals:</strong> Implementing checks to prevent empty inputs from being added to the
+                    list.</li>
+            </ul>
+
+            <h3>Learnings from the Project</h3>
+            <p>
+                Through this project, I learned how mobile applications can store data locally using TinyDB and how to
+                manage multiple items dynamically using lists.
+                I gained a deeper understanding of event-driven programming and data persistence.
+                This project also improved my abilities in logical thinking and debugging within block-based
+                environments.
+            </p>
+
+            <h3>Screenshots</h3>
+            <div style="margin-top: 1rem; text-align: center;">
+                <img src="../mit_updated.jpg" alt="MIT App Inventor - Shopping List Tracker"
+                    style="max-width: 100%; height: auto; border-radius: 0.5rem; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
+                <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #aaa;">Interface and block logic for the
+                    Shopping List Tracker app.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <span class="footer__copy">&#169; 2024 Devaprasath.S. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+
+</html>

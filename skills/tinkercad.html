@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinkercad | Devaprasath.S</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Devaprasath.S</a>
+            <a href="index.html" class="nav__link"><i class="fa-solid fa-arrow-left"></i> Back to Skills</a>
+        </nav>
+    </header>
+
+    <main class="main section container">
+        <h2 class="section__title">Tinkercad</h2>
+        <span class="section__subtitle">Circuit Design & 3D Modeling</span>
+
+        <div class="skill-doc-content">
+            <h3>Basic Tinkercad Project: Blinking Two LEDs Using Arduino</h3>
+
+            <h3>Objective</h3>
+            <p>To control two LEDs using an Arduino Uno by providing output signals through digital pins.</p>
+
+            <h3>Description</h3>
+            <p>
+                This project demonstrates the basics of digital output and timing using Arduino.
+                By programming the microcontroller, we can control the state of external components like LEDs, learning
+                about circuit connections, resistors, and the Arduino compilation process.
+            </p>
+
+            <h4>Components Required</h4>
+            <ul>
+                <li>Arduino Uno</li>
+                <li>Breadboard</li>
+                <li>2 × LEDs</li>
+                <li>2 × Resistors (220Ω or 330Ω)</li>
+                <li>Jumper wires</li>
+                <li>9V Battery (or USB power)</li>
+            </ul>
+
+            <h4>Basic Concept</h4>
+            <ul>
+                <li>Arduino digital pins give <strong>HIGH (5V)</strong> or <strong>LOW (0V)</strong>.</li>
+                <li><strong>HIGH</strong> → LED ON</li>
+                <li><strong>LOW</strong> → LED OFF</li>
+                <li>Resistor limits current and protects LED from burning out.</li>
+            </ul>
+
+            <h3>Pin Connection</h3>
+            <p><strong>LED 1:</strong></p>
+            <ul>
+                <li>Anode (long leg) → Pin 8</li>
+                <li>Cathode (short leg) → Resistor → GND</li>
+            </ul>
+            <p><strong>LED 2:</strong></p>
+            <ul>
+                <li>Anode → Pin 9</li>
+                <li>Cathode → Resistor → GND</li>
+            </ul>
+            <p><strong>Power:</strong></p>
+            <ul>
+                <li>Arduino powered using USB cable OR 9V battery connected to VIN and GND.</li>
+            </ul>
+
+            <h3>Step-by-Step in Tinkercad</h3>
+            <ol>
+                <li>Open Tinkercad → Circuits → Create New</li>
+                <li>Place the following components:
+                    <ul>
+                        <li>Arduino Uno</li>
+                        <li>Breadboard</li>
+                        <li>Two LEDs</li>
+                        <li>Two resistors</li>
+                    </ul>
+                </li>
+                <li>Connect LEDs to <strong>Pin 8</strong> and <strong>Pin 9</strong>.</li>
+                <li>Connect resistors to the <strong>GND rail</strong>.</li>
+                <li>Connect Arduino <strong>GND</strong> to breadboard <strong>GND</strong>.</li>
+            </ol>
+
+            <h3>Arduino Code</h3>
+            <pre><code class="language-cpp">
+int led1 = 8;
+int led2 = 9;
+
+void setup()
+{
+  pinMode(led1, OUTPUT);
+  pinMode(led2, OUTPUT);
+}
+
+void loop()
+{
+  digitalWrite(led1, HIGH);
+  digitalWrite(led2, LOW);
+  delay(1000); // Wait for 1000 millisecond(s)
+  
+  digitalWrite(led1, LOW);
+  digitalWrite(led2, HIGH);
+  delay(1000); // Wait for 1000 millisecond(s)
+}
+            </code></pre>
+
+            <h3>Working</h3>
+            <ul>
+                <li>LED1 glows for 1 second.</li>
+                <li>LED2 glows for the next 1 second.</li>
+                <li>They blink alternatively.</li>
+            </ul>
+
+            <h3>Output</h3>
+            <p>Two LEDs blink one after another continuously.</p>
+
+            <h3>Simulation Screenshot</h3>
+            <img src="C:\Users\Manoj kumar G\Documents\VIPIN PORTFOLIO\TINKER CAD.jpg"
+                alt="Tinkercad Project Screenshot"
+                style="width: 100%; border-radius: 0.5rem; display: block; margin-top: 1rem;">
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <span class="footer__copy">&#169; 2024 Devaprasath.S. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links | Devaprasath.S</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .links-container {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+            padding-top: 2rem;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: var(--first-color);
+            margin: 0 auto 1.5rem;
+            display: flex;
+            /* Placeholder center */
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+        }
+
+        .link-btn {
+            display: block;
+            width: 100%;
+            background-color: var(--container-color);
+            padding: 1.2rem;
+            border-radius: 3rem;
+            /* Pill shape */
+            color: var(--title-color);
+            margin-bottom: 1rem;
+            transition: .3s;
+            border: 1px solid transparent;
+            font-weight: var(--font-semi-bold);
+        }
+
+        .link-btn:hover {
+            background-color: var(--first-color);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .link-icon {
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Devaprasath.S</a>
+            <a href="index.html" class="nav__link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+        </nav>
+    </header>
+
+    <main class="main section">
+        <div class="links-container">
+            <div class="profile-img">
+                <img src="23btt009.png" alt="Profile"
+                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+            </div>
+            <h1 class="home__title" style="margin-bottom: 0.5rem;">Devaprasath.S</h1>
+            <p class="home__description" style="margin-bottom: 2rem;">Textile Technology | Developer</p>
+
+            <a href="#" class="link-btn">
+                <i class="fa-brands fa-linkedin link-icon"></i> LinkedIn
+            </a>
+            <a href="#" class="link-btn">
+                <i class="fa-brands fa-github link-icon"></i> GitHub
+            </a>
+            <a href="mailto:devaprasath.23tt@kct.ac.in" class="link-btn">
+                <i class="fa-solid fa-envelope link-icon"></i> Email Me
+            </a>
+            <a href="resume.html" class="link-btn">
+                <i class="fa-solid fa-file link-icon"></i> View Resume
+            </a>
+            <a href="index.html" class="link-btn">
+                <i class="fa-solid fa-globe link-icon"></i> Portfolio Website
+            </a>
+        </div>
+    </main>
+</body>
+
+</html>

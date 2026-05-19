@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Skills | Devaprasath.S</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .code-block {
+            background-color: #1e1e1e;
+            color: #d4d4d4;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', Courier, monospace;
+            overflow-x: auto;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .code-title {
+            color: var(--first-color);
+            font-weight: var(--font-semi-bold);
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .output-block {
+            background-color: #2d2d2d;
+            border-left: 4px solid var(--first-color);
+            padding: 1rem;
+            margin-bottom: 2rem;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+        }
+
+        .skill-section {
+            margin-bottom: 3rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav__logo">&lt; Devaprasath.S /&gt;</a>
+            <a href="index.html" class="nav__link"><i class="fa-solid fa-arrow-left"></i> Back to Skills</a>
+        </nav>
+    </header>
+
+    <main class="main section container">
+        <h2 class="section__title">Python Programming</h2>
+        <span class="section__subtitle">Code Snippets & Concepts</span>
+
+        <div class="skill-doc-content">
+            <h3>Comprehensive Guide to Python Programming</h3>
+
+            <h4>1. Introduction to the Ecosystem</h4>
+            <p>
+                Python is a high-level, interpreted scripting language that has become the de-facto standard for data
+                science, automation, and backend web development. Its philosophy, summarized by "The Zen of Python"
+                (import this), emphasizes readability, simplicity, and explicitness.
+            </p>
+            <p>
+                My proficiency in Python is grounded in a deep understanding of its internal mechanics (CPython
+                interpreter). Unlike compiled languages like C++ that manage memory manually, Python uses automatic
+                memory management via <strong>Reference Counting</strong> and a <strong>Cyclic Garbage
+                    Collector</strong>. This allows me to focus on algorithm logic rather than pointer arithmetic,
+                though I remain conscious of memory complexity (Space Complexity) when handling large datasets.
+            </p>
+
+            <h4>2. Variables, Memory, and Dynamic Typing</h4>
+            <p>
+                In Python, "Everything is an Object." I understand that variables are not boxes that hold data, but
+                <strong>Reference Pointers</strong> (Labels) to memory addresses where objects reside.
+            </p>
+            <ul>
+                <li><strong>Dynamic Typing:</strong> Types are checked at runtime. `x = 10` (int) can later become `x =
+                    "hello"` (str). This offers flexibility but requires disciplined type checking (using
+                    `isinstance()`) in large wheelbases.</li>
+                <li><strong>Mutability:</strong> I distinguish between Mutable types (Lists, Sets, Dictionaries) which
+                    can be changed in-place, and Immutable types (Integers, Floats, Strings, Tuples) which require
+                    creating new objects for any modification. This distinction is critical to avoiding "side effect"
+                    bugs when passing arguments to functions.</li>
+            </ul>
+
+            <h4>3. Advanced Data Structures Deep Dive</h4>
+            <p>The standard list is powerful, but effective engineering requires knowing when to use what.</p>
+
+            <h5>Lists (Dynamic Arrays)</h5>
+            <p>
+                Python lists are dynamic arrays of pointers. Appending is O(1) amortized, but inserting at index 0 is
+                O(n) because all subsequent pointers must shift. I leverage `List Comprehensions` (`[x**2 for x in
+                range(10)]`) for concise, Pythonic generation of sequences.
+            </p>
+
+            <h5>Dictionaries (Hash Maps)</h5>
+            <p>
+                Dictionaries are Python's most powerful tool, implementing hash tables. Key lookups are O(1) average
+                time complexity. I utilize advanced dict patterns like:
+            </p>
+            <pre><code class="language-python">
+# Dictionary Comprehension
+squares = {x: x*x for x in range(5)} 
+
+# Merging (Python 3.9+)
+dict3 = dict1 | dict2
+
+# DefaultDict (from collections)
+from collections import defaultdict
+counter = defaultdict(int) # Eliminates KeyErrors
+            </code></pre>
+
+            <h5>Tuples & Sets</h5>
+            <p>
+                I use Tuples for fixed data (records from databases) due to their lower memory overhead compared to
+                lists. Sets (Hash Sets) are my go-to for mathematical operations like Union (`|`), Intersection (`&`),
+                and Difference (`-`), and for efficiently removing duplicates from lists.
+            </p>
+
+            <h4>4. Control Flow & Algorithmic Logic</h4>
+            <p>
+                Beyond basic `if-else`, I employ robust flow control:
+            </p>
+            <ul>
+                <li><strong>Match-Case (Python 3.10+):</strong> Using structural pattern matching for cleaner
+                    replacement of complex if-elif chains.</li>
+                <li><strong>Try-Except-Else-Finally blocks:</strong> Professional error handling. 'Try' runs code,
+                    'Except' catches errors, 'Else' runs if no error occurs, and 'Finally' executes cleanup code (like
+                    closing files) regardless of outcome.</li>
+                <li><strong>Generators (`yield`):</strong> Instead of returning a massive list that consumes RAM, I use
+                    Generators to yield items one by one (Lazy Evaluation). This is crucial for processing large log
+                    files or data streams.</li>
+            </ul>
+
+            <h4>5. Object-Oriented Programming (OOP) Architecture</h4>
+            <p>
+                I design scalable code using OOP principles to model real-world systems.
+            </p>
+            <h5>Class Structure & Magic Methods (Dunder Methods)</h5>
+            <p>
+                I go beyond basic attributes to implement Python's data model:
+            </p>
+            <pre><code class="language-python">
+class Vector:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+    
+    # Operator Overloading (Polymorphism)
+    def __add__(self, other):
+        return Vector(self.x + other.x, self.y + other.y)
+    
+    # String Representation
+    def __repr__(self):
+        return f"Vector({self.x}, {self.y})"
+
+v1 = Vector(2, 4)
+v2 = Vector(1, 1)
+v3 = v1 + v2  # Uses __add__
+            </code></pre>
+            <h5>Encapsulation & Abstraction</h5>
+            <p>
+                I use single underscores (`_internal_var`) to denote protected members and double underscores
+                (`__private_var`) to invoke name mangling for privacy. I also utilize `@property` decorators to create
+                getters and setters, maintaining a clean interface while managing access logic.
+            </p>
+            <h5>Inheritance</h5>
+            <p>
+                I implement generic base classes (`Animal`) and specific derived classes (`Dog`) to promote code reuse.
+                I am familiar with Method Resolution Order (MRO) in multiple inheritance scenarios using `super()`.
+            </p>
+
+            <h4>6. File I/O and Persistence</h4>
+            <p>
+                I rarely use raw `open()` calls. Instead, I use <strong>Context Managers</strong> (`with open(...)`) to
+                ensure file handles are automatically released, preventing resource leaks.
+            </p>
+            <ul>
+                <li><strong>CSV/JSON Handling:</strong> Using the `csv` and `json` modules to serialize Python objects
+                    for data exchange with web APIs or Excel.</li>
+                <li><strong>Pickling:</strong> Using the `pickle` module for binary serialization of complex objects
+                    (though maintaining security awareness).</li>
+            </ul>
+
+            <h4>7. Functions as First-Class Citizens</h4>
+            <p>
+                In Python, functions are objects. I can pass them as arguments to other functions (Higher-Order
+                Functions).
+            </p>
+            <ul>
+                <li><strong>Lambda Functions:</strong> Anonymous one-liners (`lambda x: x*2`) used in sorting keys or
+                    `map()`/`filter()` operations.</li>
+                <li><strong>Decorators (`@wrapper`):</strong> I write custom decorators to wrap functions with
+                    additional behavior (like logging, timing execution, or authentication checks) without modifying the
+                    function's internal code.</li>
+            </ul>
+
+            <h4>8. Practical Application: Automation Script</h4>
+            <p>
+                Below is a comprehensive script demonstrating file system manipulation using the `os` and `shutil`
+                libraries to organize a Downloads folder automatically.
+            </p>
+            <pre><code class="language-python">
+import os
+import shutil
+
+def organize_folder(path):
+    """Organizes files into subfolders based on extension."""
+    if not os.path.exists(path):
+        return
+
+    extensions = {
+        'Images': ['.jpg', '.png', '.jpeg', '.gif'],
+        'Documents': ['.pdf', '.docx', '.txt'],
+        'Archives': ['.zip', '.rar']
+    }
+
+    for filename in os.listdir(path):
+        name, ext = os.path.splitext(filename)
+        
+        for folder, ext_list in extensions.items():
+            if ext.lower() in ext_list:
+                # Create folder if not exists
+                folder_path = os.path.join(path, folder)
+                os.makedirs(folder_path, exist_ok=True)
+                
+                # Move file
+                src = os.path.join(path, filename)
+                dst = os.path.join(folder_path, filename)
+                shutil.move(src, dst)
+                print(f"Moved {filename} to {folder}")
+                break
+
+if __name__ == "__main__":
+    organize_folder("C:/Users/Downloads")
+            </code></pre>
+
+            <h4>Conclusion</h4>
+            <p>
+                My Python skills extend far beyond basic syntax. I am capable of designing robust, memory-efficient, and
+                readable software architectures. Whether it is performing complex mathematical simulations with `NumPy`,
+                automating system administration tasks, or building full-scale backend logic, I apply best practices and
+                a deep understanding of Computer Science fundamentals to solve engineering problems.
+            </p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <span class="footer__copy">&#169; 2024 Devaprasath.S. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+
+</html>

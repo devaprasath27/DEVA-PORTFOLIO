@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fusion 360 | Devaprasath.S</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Devaprasath.S</a>
+            <a href="index.html" class="nav__link"><i class="fa-solid fa-arrow-left"></i> Back to Skills</a>
+        </nav>
+    </header>
+
+    <main class="main section container">
+        <h2 class="section__title">Fusion 360</h2>
+        <span class="section__subtitle">3D Modeling & CAD Design</span>
+
+        <div class="skill-doc-content">
+            <h3>Comprehensive Guide to Autodesk Fusion 360</h3>
+
+            <h4>1. Introduction to Integrated CAD/CAM/CAE</h4>
+            <p>
+                Autodesk Fusion 360 represents a paradigm shift in the world of product design and manufacturing. Unlike
+                traditional legacy CAD systems that separate design, engineering, and manufacturing into distinct
+                software silos, Fusion 360 unifies these disciplines into a single cloud-based platform. This
+                integration is crucial for the modern "Product Design and Manufacturing Collection" workflow, enabling
+                seamless data transition from conceptualization to physical production.
+            </p>
+            <p>
+                My expertise in Fusion 360 is not just about using the tools, but understanding the underlying
+                philosophy of <strong>Product Lifecycle Management (PLM)</strong>. By leveraging the cloud, Fusion 360
+                allows for version control, collaborative design reviews in real-time, and cross-platform accessibility.
+                I utilize this tool to bridge the gap between organic industrial design and precise mechanical
+                engineering.
+            </p>
+
+            <h4>2. The User Interface and Design Philosophy</h4>
+            <p>
+                Navigating Fusion 360 requires a mastery of its distinct workspaces. I operate fluently across the
+                entire spectrum:
+            </p>
+            <ul>
+                <li><strong>Design Workspace:</strong> The primary environment for solid and surface modeling.</li>
+                <li><strong>Render Workspace:</strong> For visualization and material study.</li>
+                <li><strong>Animation Workspace:</strong> For creating exploded views and assembly instructions.</li>
+                <li><strong>Simulation Workspace:</strong> For Finite Element Analysis (FEA) to test structural
+                    integrity.</li>
+                <li><strong>Manufacture Workspace:</strong> For generating CAM toolpaths (G-code) for CNC machining.
+                </li>
+                <li><strong>Drawing Workspace:</strong> For creating 2D technical documentation (ISO/ANSI standards).
+                </li>
+            </ul>
+            <p>
+                A key feature I rely on is the <strong>Timeline History</strong>. This "parametric" nature allows me to
+                roll back the design history, modify a sketch dimension or feature parameter, and have those changes
+                propagate forward through the entire model. This differs significantly from "Direct Modeling," providing
+                a robust framework for iterative design.
+            </p>
+
+            <h4>3. Sketching: The Foundation of Design</h4>
+            <p>
+                Almost every 3D body starts with a 2D sketch. I strictly adhere to the "Fully Constrained" philosophy. A
+                sketch is not complete until all its geometry is black (defined).
+            </p>
+            <h5>Geometric Constraints</h5>
+            <p>
+                I utilize the full suite of constraints to define shape behavior rather than relying solely on
+                dimensions:
+            </p>
+            <ul>
+                <li><strong>Coincident & Collinear:</strong> Aligning points and lines to maintain topology.</li>
+                <li><strong>Tangent & Curvature (G2):</strong> Ensuring smooth transitions between lines and splines,
+                    essential for aesthetic surfacing.</li>
+                <li><strong>Symmetry:</strong> reducing design effort by mirroring geometry across construction lines.
+                </li>
+            </ul>
+            <p>
+                I also employ <strong>Construction Geometry</strong> to create reference skeletons that drive the main
+                forms, keeping profiles clean and robust against breakage during updates.
+            </p>
+
+            <h4>4. Solid Modeling (Parametric Design)</h4>
+            <p>
+                My solid modeling workflow focuses on creating watertight, manufacturable bodies.
+            </p>
+            <ul>
+                <li><strong>Create Tools:</strong> I use Extrude for prismatic shapes, Revolve for axisymmetric parts,
+                    Swipe for piping/tubing, and Loft for complex transitions between varying profiles.</li>
+                <li><strong>Modify Tools:</strong> Fillets and Chamfers are applied at the end of the history tree to
+                    avoid "heavy" geometry calculations during the design phase. Draft angles are added for injection
+                    molded parts to ensure mold release.</li>
+                <li><strong>Boolean Operations:</strong> Combine, Cut, and Intersect commands are used to merge
+                    multi-body parts or create complex cavities.</li>
+                <li><strong>Patterning:</strong> Rectangular, Circular, and Path patterns are used to replicate features
+                    (like ventilation holes or gear teeth) efficiently, often linked to user parameters for easy
+                    quantity adjustments.</li>
+            </ul>
+
+            <h4>5. Surface Modeling & Form (T-Splines)</h4>
+            <p>
+                For organic products like handheld devices or automotive parts, primitives are insufficient. I utilize
+                the <strong>Form Workspace (T-Splines)</strong> to sculpt freeform geometry.
+            </p>
+            <p>
+                This involves pushing and pulling vertices, edges, and faces to "sculpt" digital clay. The challenge
+                here is maintaining surface continuity. I ensure <strong>Zebra Analysis</strong> and <strong>Curvature
+                    Map Analysis</strong> are green to verify Class-A surface quality (G2/G3 continuity), preventing
+                visual artifacts in reflections. Once the surface shell is complete, I use the "Stitch" command to
+                convert it into a solid body for detailed engineering features.
+            </p>
+
+            <h4>6. Assembly Design & Mechanisms</h4>
+            <p>
+                Designing single parts is simple; designing functioning systems is engineering. I use a "Top-Down"
+                design approach (designing parts within the context of the assembly) to ensure fit and function.
+            </p>
+            <h5>Joints vs. Constraints</h5>
+            <p>
+                Fusion 360 uses Joints to define motion. I map the Degrees of Freedom (DOF):
+            </p>
+            <ul>
+                <li><strong>Rigid:</strong> 0 DOF (Welding/Bolting).</li>
+                <li><strong>Revolute:</strong> 1 Rotational DOF (Hinges/Bearings).</li>
+                <li><strong>Slider:</strong> 1 Translational DOF (Pistons/Drawers).</li>
+                <li><strong>Cylindrical:</strong> 1 Rotation + 1 Translation (Bolts screwing in).</li>
+                <li><strong>Planar & Ball:</strong> Measuring complex spatial movement.</li>
+            </ul>
+            <p>
+                I also implement <strong>Contact Sets</strong> and <strong>Motion Links</strong> to simulate gear trains
+                and cam followers, allowing me to visualize the mechanism's operation before a single physical prototype
+                is made.
+            </p>
+
+            <h4>7. Simulation (Finite Element Analysis)</h4>
+            <p>
+                To validate my designs, I use the Simulation workspace.
+            </p>
+            <ul>
+                <li><strong>Static Stress:</strong> I apply loads (Force, Pressure, Moment) and Constraints (Fixed, Pin,
+                    frictionless) to analyze Von Mises stress and Safety Factors. This helps in weight optimization
+                    (Topology Optimization).</li>
+                <li><strong>Thermal Analysis:</strong> simulating heat dissipation in electronic enclosures to prevent
+                    overheating.</li>
+                <li><strong>Buckling:</strong> Analyzing slender columns or thin-walled structures under compression.
+                </li>
+            </ul>
+
+            <h4>8. Manufacturing (CAM)</h4>
+            <p>
+                Fusion 360 excels in CAM. I generate toolpaths for 3-axis CNC milling:
+            </p>
+            <ul>
+                <li><strong>2D Adaptive Clearing:</strong> High-efficiency roughing strategies to maintain constant tool
+                    load and extend cutter life.</li>
+                <li><strong>Pocketing & Contouring:</strong> Finishing operations for dimensional accuracy.</li>
+                <li><strong>Simulation:</strong> verifying toolpaths for collisions (crashes) with fixtures or stock
+                    material before exporting G-code.</li>
+            </ul>
+            <p>
+                I am also familiar with the 3D print preparation workflow, generating supports and slicing models for
+                additive manufacturing.
+            </p>
+
+            <h4>9. Rendering & Visualization</h4>
+            <p>
+                Presentation is as important as function. In the Render workspace, I assign physical materials (ABS,
+                Anodized Aluminum, Polycarbonate, Glass) that carry true optical and structural properties.
+            </p>
+            <p>
+                I configure the scene with HDRI (High Dynamic Range Imaging) lighting to simulate real-world
+                environments. I adjust camera settings like Focal Length (35mm vs 85mm) and Depth of Field to create
+                cinematic product shots. Cloud rendering is used for high-resolution final output.
+            </p>
+
+            <h4>Conclusion</h4>
+            <p>
+                My proficiency in Fusion 360 is comprehensive. From the mathematical precision of parametric sketching
+                to the artistic freedom of T-spline sculpting, and further into the engineering validation of FEA and
+                CAM, I utilize this tool to its full potential to turn concepts into reality.
+            </p>
+
+            <h3>Project Gallery</h3>
+            <img src="../fusion.png" alt="Fusion 360 Projects"
+                style="width: 100%; border-radius: 0.5rem; display: block; margin-top: 1rem; box-shadow: 0 4px 6px rgba(0,0,0,0.3);">
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <span class="footer__copy">&#169; 2024 Devaprasath.S. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+
+</html>
